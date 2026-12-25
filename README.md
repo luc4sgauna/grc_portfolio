@@ -6,7 +6,7 @@ I'm Lucas, an Information Security Specialist with experience in IT operations, 
 
 ## 🔍 About Me
 
-- 🛡️ GRC Analyst | SOC 2, ISO 27001, NIST, HIPAA, PCI-DSS
+- 🛡️ GRC Engineer | SOC 2, ISO 27001, NIST, HIPAA, PCI-DSS
 - 🧰 Tools: OneTrust, RSA Archer, BitSight, Jira, ServiceNow
 - 🎯 Passionate about helping organizations build secure ecosystems
 
